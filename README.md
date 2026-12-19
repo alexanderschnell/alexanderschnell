@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./header-ed1926ae.svg" alt="Alexander Schnell - FSWEP Mainframe Developer at ESDC, writing COBOL and JCL on the mainframe through the Asgard terminal. Also Java, C, C++, JavaScript, LLMs." width="100%"/>
+  <img src="./header-e0f34623.svg" alt="Alexander Schnell - FSWEP Mainframe Developer at ESDC, writing COBOL and JCL on the mainframe through the Asgard terminal. Also Java, C, C++, JavaScript, LLMs." width="100%"/>
 </p>
